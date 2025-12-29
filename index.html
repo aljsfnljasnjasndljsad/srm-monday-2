@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sourcing Wizard (SOP-19)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__left">
+      <div class="title">Sourcing Wizard</div>
+      <div class="subtitle">Simple, consistent decisions + required data capture (SOP-19 aligned)</div>
+    </div>
+    <div class="topbar__right">
+      <button id="btnNewCase" class="btn btn--ghost" type="button">New case</button>
+      <button id="btnCopyJson" class="btn btn--ghost" type="button">Copy JSON</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="card">
+        <div class="card__title">Where you are</div>
+        <div class="progress">
+          <div class="progress__bar" id="progressBar"></div>
+        </div>
+        <div class="progress__text" id="progressText">0%</div>
+        <div class="chips" id="contextChips"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__title">Steps (in order)</div>
+        <div class="stepList" id="stepList"></div>
+      </div>
+
+      <div class="card small">
+        <div class="muted">
+          Auto-saves in this browser only (localStorage). Use Summary → PDF/JSON for records.
+        </div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div id="missingBox"></div>
+      <div id="stepContent"></div>
+
+      <div class="nav">
+        <button id="btnBack" class="btn btn--ghost" type="button">Back</button>
+        <button id="btnNext" class="btn" type="button">Next</button>
+      </div>
+
+      <div class="footnote">
+        Touchpoints: 🗂️ eQMS • 💳 ERP • 🏭 MES
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
